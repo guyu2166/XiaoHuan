@@ -1,4 +1,5 @@
 /build/
+/kws/assets/onnxruntime.dll
 /kws/work/
 /kws/work3/
 /kws/assets/model/active-*.txt

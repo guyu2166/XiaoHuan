@@ -75,7 +75,7 @@ Set-Location XiaoHuan
 .\build.ps1
 ```
 
-输出为 `build\小唤.exe`。发布版采用便于下载的英文文件名。若要执行回归测试，请在带图形桌面、英语和普通话 SAPI 合成语音的 Windows 环境中运行下列命令。
+首次构建会在本机合并 `kws/onnxruntime.dll.zip.001` 和 `.002`，解压并校验 ONNX Runtime，无需联网。输出为 `build\小唤.exe`。发布版采用便于下载的英文文件名。若要执行回归测试，请在带图形桌面、英语和普通话 SAPI 合成语音的 Windows 环境中运行下列命令。
 
 ```powershell
 .\build.ps1 -Check

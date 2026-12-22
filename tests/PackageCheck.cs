@@ -32,6 +32,8 @@ namespace DotWake
             }
             Console.WriteLine("PASS: {0} embedded files, {1}, {2}",count,arch,app.GetName().Version);
             Console.WriteLine("Referenced assemblies: "+String.Join(", ",app.GetReferencedAssemblies().Select(n=>n.Name)));
+            if (count != 15) throw new InvalidDataException("Missing bundled resources");
+            if (args.Length == 2 && args[1] == "--resources-only") return;
             // WAVE_FORMAT_QUERY is capability-only. It never opens an audio stream.
             byte[] format={1,0,1,0,128,62,0,0,0,125,0,0,2,0,16,0,0,0};
             var devices=Microphones.All();
